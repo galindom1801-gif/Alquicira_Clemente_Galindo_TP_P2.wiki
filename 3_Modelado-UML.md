@@ -4,7 +4,7 @@
 
 ## Diagrama de la secuencia : Asignar rutina
 
-##Justificación
+## Justificación
 
 Cada diagrama representa una vista diferente del sistema:
 * Casos de uso = Requisitos funcionales
