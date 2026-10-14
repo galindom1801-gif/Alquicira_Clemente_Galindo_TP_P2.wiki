@@ -12,7 +12,7 @@ descanso.
 
 6. El sistema debe permitir mostrar qué entrenador está asignado a cada usuario.
 
-7. El sistema debe permitir buscar usuarios, entrenadores y rutinas por su nombre
+7. El sistema debe permitir buscar usuarios, entrenadores y rutinas por su nombre.
 
 ## Requerimientos no funcionales
 1. La interfaz debe ser de línea de comandos (consola), clara y amigable.
