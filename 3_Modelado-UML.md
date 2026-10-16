@@ -1,5 +1,6 @@
 ## Diagrama de Casos de uso 
-falta
+<img width="430" height="567" alt="casos de uso" src="https://github.com/user-attachments/assets/5e77fb05-46a3-4862-aa77-0f4e5f41d58b" />
+
 ## Diagrama de Clases 
 <img width="1057" height="325" alt="Diagrama de clases" src="https://github.com/user-attachments/assets/a5be9f35-4fd9-45ed-8af0-280054024af6" />
 
